@@ -1,0 +1,4 @@
+model:
+  story_model_name: "Metallama_Finetune_alcama_Q8"
+  translation_model_name: "Metallama_Finetune_translation_Q8"
+
